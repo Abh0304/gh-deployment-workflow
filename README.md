@@ -1,0 +1,1 @@
+This is a project where I learn on the workings of CI/CD
