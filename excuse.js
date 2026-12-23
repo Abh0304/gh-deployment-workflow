@@ -1,6 +1,6 @@
 const excuses = [
     "My cat ate my dog",
-    "My friend is a gay",
+    "My keyboard is on strike",
     "Coconut is not a tree rather a grass",
     "Patha Patha Patha"
 ];
